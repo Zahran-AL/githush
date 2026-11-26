@@ -1,0 +1,233 @@
+.block-container {
+    max-width: 51rem;
+    padding-top: clamp(2.5rem, 6vh, 4.5rem);
+}
+
+h1 {
+    letter-spacing: -0.035em;
+    line-height: 1.05;
+    text-wrap: balance;
+}
+
+.helpdesk-intro {
+    max-width: 54ch;
+    color: #4c506d;
+    font-size: 1.08rem;
+    line-height: 1.55;
+}
+
+::selection {
+    background: #dcdff6;
+    color: #20233b;
+}
+
+a {
+    text-underline-offset: 0.18em;
+}
+
+.st-key-helpdesk_examples [data-testid="stVerticalBlock"] {
+    gap: 0.45rem;
+}
+
+.st-key-helpdesk_examples [data-testid="stHorizontalBlock"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.st-key-helpdesk_examples [data-testid="stColumn"] {
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 0;
+}
+
+.answer-panel {
+    --answer-border: #d9d9e6;
+    --answer-accent: #40498f;
+    --answer-ink: #20233b;
+    --answer-muted: #535673;
+    --answer-padding: clamp(1rem, 3.4vw, 1.75rem);
+    margin-top: 0.6rem;
+    overflow: hidden;
+    border: 1px solid var(--answer-border);
+    border-radius: 0.875rem;
+    background: #fff;
+    color: var(--answer-ink);
+}
+
+.answer-header,
+.answer-main,
+.answer-sources {
+    padding-inline: var(--answer-padding);
+}
+
+.answer-header {
+    padding-block: 1.15rem;
+    border-bottom: 1px solid var(--answer-border);
+}
+
+.answer-header h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 1.58rem;
+    line-height: 1.2;
+    letter-spacing: -0.026em;
+}
+
+.answer-header .answer-question {
+    margin: 0.4rem 0 0;
+    color: var(--answer-muted);
+    overflow-wrap: anywhere;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.answer-main {
+    padding-block: 1rem 1.35rem;
+}
+
+.answer-main .answer-note {
+    margin: 0 0 0.85rem;
+    color: var(--answer-muted);
+    font-size: 0.86rem;
+}
+
+.answer-prose {
+    max-width: 70ch;
+    overflow-wrap: anywhere;
+    font-size: 1rem;
+    line-height: 1.62;
+}
+
+.answer-prose p,
+.answer-prose ol,
+.answer-prose pre {
+    margin: 0 0 0.85rem;
+    line-height: inherit;
+}
+
+.answer-prose > :last-child,
+.answer-prose li > :last-child {
+    margin-bottom: 0;
+}
+
+.answer-prose ol {
+    padding-inline-start: 1.55rem;
+}
+
+.answer-prose li {
+    margin-bottom: 0.55rem;
+    padding-inline-start: 0.28rem;
+}
+
+.answer-prose li:last-child {
+    margin-bottom: 0;
+}
+
+.answer-prose li::marker {
+    color: var(--answer-accent);
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+}
+
+.answer-prose pre {
+    padding: 0.75rem 0.9rem;
+    border: 1px solid #dddeee;
+    border-radius: 0.5rem;
+    background: #f3f3fa;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.answer-prose pre code {
+    padding: 0;
+    background: transparent;
+    color: #262d61;
+    font-size: 0.86rem;
+    white-space: inherit;
+}
+
+.answer-sources {
+    padding-block: 0.95rem 1.05rem;
+    border-top: 1px solid var(--answer-border);
+    background: #f6f5fa;
+}
+
+.answer-sources h3 {
+    margin: 0 0 0.4rem;
+    padding: 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.answer-sources ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.answer-sources li {
+    margin: 0;
+}
+
+.answer-sources li + li {
+    border-top: 1px solid var(--answer-border);
+}
+
+.answer-sources a {
+    display: block;
+    padding-block: 0.48rem;
+    width: fit-content;
+    max-width: 100%;
+    color: var(--answer-accent);
+    line-height: 1.35;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.answer-sources a:focus-visible {
+    border-radius: 0.2rem;
+    outline: 2px solid var(--answer-accent);
+    outline-offset: 3px;
+}
+
+.answer-source-title {
+    font-weight: 650;
+    text-decoration: underline;
+    text-decoration-color: #8d91bb;
+}
+
+.answer-sources a:hover .answer-source-title {
+    text-decoration-color: currentColor;
+}
+
+.answer-source-article {
+    display: block;
+    margin-top: 0.14rem;
+    color: var(--answer-muted);
+    font-size: 0.88rem;
+}
+
+.answer-panel .answer-decline {
+    margin: 0;
+    padding: 1rem var(--answer-padding);
+    background: #f6f5fa;
+    color: var(--answer-ink);
+}
+
+.excerpt {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+@media (max-width: 38rem) {
+    .st-key-helpdesk_examples [data-testid="stColumn"] {
+        flex: 0 1 auto !important;
+        width: auto !important;
+    }
+
+    .answer-prose pre {
+        padding-inline: 0.65rem;
+    }
+}

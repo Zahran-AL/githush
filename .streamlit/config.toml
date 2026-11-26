@@ -1,0 +1,17 @@
+[server]
+headless = true
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#4A54A5"
+backgroundColor = "#FAF9F6"
+secondaryBackgroundColor = "#EEEDF5"
+textColor = "#20233B"
+font = "sans serif"

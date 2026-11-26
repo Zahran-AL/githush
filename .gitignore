@@ -1,0 +1,26 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+/.streamlit/secrets.toml
+/.impeccable/
+
+# Generated data and browser QA files. Keep the demo linked in the README.
+/.data/
+/.playwright-cli/
+/output/*
+!/output/playwright/
+/output/playwright/*
+!/output/playwright/github-contributor-helpdesk.webm
+
+# Operating system files
+.DS_Store
+Thumbs.db
